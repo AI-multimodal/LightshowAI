@@ -175,7 +175,7 @@ Validate config:
 ### 7. Start Dash app in a separate terminal
 
     conda activate LightshowAI
-    cd /Users/ozgurkilic/Projects/AmSC/LightShow_AI/NewGUI/LightshowAI
+    cd <LightshowAI_Folder>
     ./scripts/run-xas-local.sh
 
 ### 8. Open in browser
