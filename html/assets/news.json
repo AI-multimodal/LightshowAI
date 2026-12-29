@@ -11,11 +11,11 @@
         }
       },
       {
-        "banner": "The Ti K-edge XANES benchmark paper is on [paper].",
-        "details": "The Ti K-edge XANES benchmark paper is on arXiv ([paper]). It evaluates key physical effects in the simulations and compares simulated spectra with experimental data. It describes how the Ti VASP model accounts for many-body shake-up effects.",
+        "banner": "The Ti K-edge XANES benchmark paper is in [paper].",
+        "details": "The Ti K-edge XANES benchmark paper is published in [paper]. It evaluates key physical effects in the simulations and compares simulated spectra with experimental data. It describes how the Ti VASP model accounts for many-body shake-up effects.",
         "paper": {
-          "label": "arXiv:2609.33776",
-          "url": "https://arxiv.org/abs/2609.33776"
+          "label": "Phys. Rev. Materials 10, 125002 (2026)",
+          "url": "https://doi.org/10.1103/6hcv-p8wg"
         }
       }
     ]
